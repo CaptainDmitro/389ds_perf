@@ -1,2 +1,18 @@
-# 389ds_perf
-This repository contains scripts to reproduce perf bug in 389ds
+
+----------
+* [Prerequirements](#Prerequirements)
+* [Launching](#Launching)  
+
+Prerequirements
+----------
+    sudo apt-get install python3-pip
+    python3 -m pip install --upgrade pip
+    python3 -m pip install ldap3
+
+Launching
+-----------------
+1. Run docker/start.sh
+2. Configure credentials variables in `test.py` (HOST, PORT, PASSWORD etc.)
+3. Once 389ds started and ready to accept connections run script:
+
+    `python3 test.py`
