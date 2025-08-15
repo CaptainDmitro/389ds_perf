@@ -62,7 +62,7 @@ def main():
         close_connection(conns)
 
 def vlv_search(conn, skip=0, top=SEARCH_RANGE, object_count=0, sort=["cn"]):
-    controls = controls=[VlvControl(0, top-1, skip, object_count).encode(), SortControl(sort).encode()]
+    controls = controls=[VlvControl(0, top-1, skip, object_count, True).encode(), SortControl(sort, True).encode()]
     return ldap_search(conn, '(objectClass=*)', controls=controls)
 
 def insert(conns, type, attrs):
